@@ -1,0 +1,8 @@
+/* Minimal styling for Quantm shortcodes */
+.quantm-login, .quantm-dashboard, .quantm-trades, .quantm-rules {
+    border: 1px solid #ddd;
+    padding: 12px;
+    margin-bottom: 16px;
+    background: #fff;
+}
+.quantm-login-result { margin-top: 8px; }
